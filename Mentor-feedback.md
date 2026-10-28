@@ -1,4 +1,4 @@
-# Mentor feedback
+# Mentor feedback S15
 https://github.com/fdnd-task/dont-repeat-yourself-component-library/wiki/Wrap%E2%80%90up#4-mentor-feedback
 
 Vandaag gaan jullie reflecteren op jullie rol als mentor. Daarbij krijgen jullie feedback van de eerstejaars op jullie rol als mentor en gaan jullie die twee samenvoegen.
