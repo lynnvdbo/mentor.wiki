@@ -41,6 +41,21 @@ Deugdelijk handelen, iets wat elk persoon in potentie kan doen, is gericht op he
 
 `Tekort -----_----------------------- Teveel`
 
-Ik heb feedback gekregen van de 1e jaars. Een verbeterpunt is om soms iets actiever vragen te stellen aan een student. 
-Wat ik mee wil meenemen in de volgende periode is iets actie
+
+## Feeback 1e jaars
+
+Dit is de feedback die ik heb gekregen van de 1e jaar. Ik ben er tevreden mee en wat ik
+graag mee wil nemen naar de volgende periode is soms wat actiever vragen stellen aan studenten en feedback in issues verwerken.
+Verder ben ik tot nu toe elke keer aanwezig geweest om te mentoren.
+
+<img width="500" height="550" alt="IMG_8731" src="https://github.com/user-attachments/assets/79da16cf-5be5-4854-b032-4fa1c2fe3536"/>
+
+
+
+
+
+
+
+
+
 
