@@ -56,7 +56,7 @@ _ Eigen reflectie | ^ 1e jaars | ! waar ik de volgende periode zou willen staan
 
 Je bent een keer per twee weken aanwezig op het afgesproken moment
 
-`Tekort -------------^_------------- Teveel`
+`Tekort -------------^_!------------- Teveel`
 
  - Je stapt actief op eerstejaars studenten af om ze te helpen
 
@@ -81,6 +81,8 @@ Je bent een keer per twee weken aanwezig op het afgesproken moment
 - Je houdt de squad leader van jaar 1 op de hoogte van de vorderingen van eerstejaars studenten die je begeleidt
 
 `Tekort -----_------!---------------- Teveel`
+
+### Conculsie
 
 Ik ben er tevreden met de feedback die ik heb gekregen van de 1e jaars. Wat ik graag mee zou willen nemen naar de volgende periode is soms wat actiever vragen stellen aan studenten en feedback in issues verwerken.
 Verder ben ik tot nu toe elke keer aanwezig geweest om te mentoren.
