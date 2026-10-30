@@ -118,6 +118,9 @@ __________________________________________
 ## Conclusie
 
 Ik ben er tevreden met de feedback die ik heb gekregen van de 1e jaars. Wat ik graag mee zou willen nemen naar de volgende periode is soms wat actiever vragen stellen aan studenten en feedback in issues verwerken.
+
+Om dit de volgende periode te lukken slagen wil ik vaker aan alle studenten die in mijn groepje zit vragen stellen of het allemaal lukt en of ze hulp nodig hebben. En daarnaast meer issues met feedback inschieten bij het bijpassende issue.
+
 Verder ben ik tot nu toe elke keer aanwezig geweest om te mentoren.
 
 
