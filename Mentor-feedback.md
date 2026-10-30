@@ -82,7 +82,7 @@ Je bent een keer per twee weken aanwezig op het afgesproken moment
 
 `Tekort -----_------!---------------- Teveel`
 
-### Conculsie
+### Conclusie
 
 Ik ben er tevreden met de feedback die ik heb gekregen van de 1e jaars. Wat ik graag mee zou willen nemen naar de volgende periode is soms wat actiever vragen stellen aan studenten en feedback in issues verwerken.
 Verder ben ik tot nu toe elke keer aanwezig geweest om te mentoren.
