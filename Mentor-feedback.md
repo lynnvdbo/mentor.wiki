@@ -15,7 +15,7 @@ Deugdelijk handelen, iets wat elk persoon in potentie kan doen, is gericht op he
 
 ### Eigen reflectie
 
-_ Eigen reflectie | ^ 1e jaars
+_ Eigen reflectie 
 
 - Je bent een keer per twee weken aanwezig op het afgesproken moment
 
