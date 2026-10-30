@@ -121,6 +121,8 @@ Ik ben er tevreden met de feedback die ik heb gekregen van de 1e jaars. Wat ik g
 
 Om dit de volgende periode te lukken slagen wil ik vaker aan alle studenten die in mijn groepje zit vragen stellen of het allemaal lukt en of ze hulp nodig hebben. En daarnaast meer issues met feedback inschieten bij het bijpassende issue.
 
+Van krijn had ik ook nog feedback gekregen, op de feedback die ik gegeven heb. Dat was dat ik mijn verwoordingen in een issue meer op het niveau van de betreffende student moet typen en goede linkjes van mdn linken.
+
 Verder ben ik tot nu toe elke keer aanwezig geweest om te mentoren. Dit wil ik ook zo volhouden bij de volgende periode.
 
 
